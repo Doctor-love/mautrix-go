@@ -80,6 +80,7 @@ type BridgeConfig struct {
 	CleanupOnLogout           CleanupOnLogouts `yaml:"cleanup_on_logout"`
 	Relay                     RelayConfig      `yaml:"relay"`
 	Permissions               PermissionConfig `yaml:"permissions"`
+	PublicPortals             bool             `yaml:"public_portals"`
 	Backfill                  BackfillConfig   `yaml:"backfill"`
 }
 
